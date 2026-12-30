@@ -1,0 +1,12 @@
+Issue Type,Issue key,Issue id,Summary,Assignee,Assignee Id,Reporter,Reporter Id,Priority,Status,Resolution,Created,Updated,Due date
+Story,PRP-14,10026,Roll out and review,,,chinmay Pawar,712020:eaa9ceb9-bd6e-4285-8539-809a8f21b975,Medium,To Do,,31/Dec/26 1:24 AM,31/Dec/26 1:28 AM,
+Story,PRP-13,10025,Pilot with 10% traffic,,,chinmay Pawar,712020:eaa9ceb9-bd6e-4285-8539-809a8f21b975,Medium,To Do,,31/Dec/26 1:24 AM,31/Dec/26 1:28 AM,
+Story,PRP-12,10024,Write and run test cases,,,chinmay Pawar,712020:eaa9ceb9-bd6e-4285-8539-809a8f21b975,Medium,To Do,,31/Dec/26 1:24 AM,31/Dec/26 1:28 AM,
+Story,PRP-11,10023,Track failure rate by bank,,,chinmay Pawar,712020:eaa9ceb9-bd6e-4285-8539-809a8f21b975,Medium,To Do,,31/Dec/26 1:04 AM,31/Dec/26 1:27 AM,
+Story,PRP-10,10022,Check status before retry,,,chinmay Pawar,712020:eaa9ceb9-bd6e-4285-8539-809a8f21b975,Medium,To Do,,31/Dec/26 1:04 AM,31/Dec/26 1:27 AM,
+Story,PRP-9,10021,Offer another payment method,,,chinmay Pawar,712020:eaa9ceb9-bd6e-4285-8539-809a8f21b975,Medium,To Do,,31/Dec/26 1:04 AM,31/Dec/26 1:27 AM,
+Story,PRP-8,10020,Retry payment safely,,,chinmay Pawar,712020:eaa9ceb9-bd6e-4285-8539-809a8f21b975,Medium,To Do,,31/Dec/26 1:04 AM,31/Dec/26 1:27 AM,
+Story,PRP-7,10019,Design failed payment screen,,,chinmay Pawar,712020:eaa9ceb9-bd6e-4285-8539-809a8f21b975,Medium,To Do,,31/Dec/26 1:03 AM,31/Dec/26 1:03 AM,
+Story,PRP-6,10018,Raise issue with Bank C,,,chinmay Pawar,712020:eaa9ceb9-bd6e-4285-8539-809a8f21b975,Medium,To Do,,31/Dec/26 1:02 AM,31/Dec/26 1:02 AM,
+Story,PRP-5,10017,Map payment flow,,,chinmay Pawar,712020:eaa9ceb9-bd6e-4285-8539-809a8f21b975,Medium,To Do,,31/Dec/26 1:02 AM,31/Dec/26 1:02 AM,
+Story,PRP-4,10016,Analyse Bank C timeouts,,,chinmay Pawar,712020:eaa9ceb9-bd6e-4285-8539-809a8f21b975,Medium,To Do,,31/Dec/26 1:02 AM,31/Dec/26 1:02 AM,
